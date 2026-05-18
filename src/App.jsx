@@ -31,7 +31,7 @@ const App = () => {
       </div>
       <Skills />
       {/* <WorkExperience /> */}
-      <Project />
+      {/* <Project /> */}
       <AboutMe />
       <Contact />
       <Footer />

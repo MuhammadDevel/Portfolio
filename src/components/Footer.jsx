@@ -27,9 +27,9 @@ const Footer = () => {
             <li>
               <Link to="about" smooth spy offset={-80} className="menu-item">About Me</Link>
             </li>
-            <li>
+            {/* <li>
               <Link to="projects" smooth spy offset={-80} className="menu-item">Projects</Link>
-            </li>
+            </li> */}
             <li>
               <Link to="contact" smooth spy offset={-80} className="menu-item">Contact</Link>
             </li>
@@ -74,7 +74,7 @@ const Footer = () => {
         </div>
 
         <span className="block text-sm text-gray-500 text-center dark:text-gray-400">
-          © 2025 <Link className="hover:underline" to="hero" smooth spy offset={-80}>Muhammad_Devel™</Link>. All Rights Reserved.
+          © 2026 <Link className="hover:underline" to="hero" smooth spy offset={-80}>Muhammad_Devel™</Link>. All Rights Reserved.
         </span>
       </div>
     </motion.footer>

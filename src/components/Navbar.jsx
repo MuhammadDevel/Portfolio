@@ -9,7 +9,7 @@ const menuLinks = [
   { to: 'hero', label: 'Home' },
   { to: 'skills', label: 'Skills' },
   // { to: 'experience', label: 'Work Experience' },
-  { to: 'projects', label: 'Projects' },
+  // { to: 'projects', label: 'Projects' },
   { to: 'about', label: 'About Me' },
   { to: 'contact', label: 'Contact' },
 ]

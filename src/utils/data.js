@@ -1,82 +1,78 @@
-// import { FaDiagramNext } from "react-icons/fa6";
 import {
-    IoLogoJavascript,
-    // IoLogoHtml5,
-    IoLogoReact,
-    // IoLogoNodejs,
-    // IoLogoGithub,
-} from "react-icons/io5";
-import { RiTailwindCssFill } from "react-icons/ri";
-import { SiCss3, SiGithub, SiHtml5 } from "react-icons/si";
-import { TbBrandFramerMotion } from "react-icons/tb";
+    SiPython,
+    SiPostgresql,
+    SiNumpy,
+    SiPandas,
+    SiGithub,
+    SiHtml5
+} from "react-icons/si";
+import { FaFileExcel } from "react-icons/fa";
+import { TbMathFunction } from "react-icons/tb"; // matplotlib, seaborn, plotly
 
 export const PROFILE_DATA = {
-    name: "Muhammad Zaidi",
-    tagline: "Building the future, one line of code at a time – a passionate frontend developer ready to grow and create!",
-    jobTitle: "Frontend Developer",
+    name: "Muhammad Devel",
+    tagline: "Turning data into insights – a passionate Data Analyst focused on Python, SQL & visualization.",
+    jobTitle: "Data Analyst",
     location: "Karachi, Pakistan",
-    // yearsOfExperience: 0,
+
     skills: [
-        "JavaScript",
-        "React.js",
-        "Tailwind CSS",
-        "CSS",
-        "HTML",
+        "Python",
+        "SQL",
+        "Data Analysis",
+        "Data Visualization",
+        "Power BI",
+        "Excel",
+        "Pandas & NumPy",
         "Git & GitHub",
-        "Motion",
-        // "Mongodb",
-        // "Next.js",
-        // "Node.js",
-        // "Express.js",
     ],
+
     email: "muhammad.devel9@gmail.com",
     phone: "0331-2913985",
-    // website: "https://mohammadaunzaidi6@gmail.com",
     whatsapp: "+92-312913985"
 };
 
 export const SKILLS = [
     {
         id: "01",
-        icon: IoLogoJavascript,
-        title: "JavaScript",
-        comment: "Strong understanding of JavaScript fundamentals and DOM manipulation. Actively building interactive and dynamic web applications.",
+        icon: SiPython,
+        title: "Python",
+        comment: "Core language for data analysis, automation, and data-driven problem solving.",
     },
     {
         id: "02",
-        icon: IoLogoReact,
-        title: "React.js",
-        comment: "Focused on creating responsive, component-based user interfaces using React. Experienced in props, state, and hooks.",
+        icon: SiNumpy,
+        title: "NumPy",
+        comment: "Efficient numerical computing and array-based data processing.",
     },
     {
         id: "03",
-        icon: RiTailwindCssFill,
-        title: "Tailwind CSS",
-        comment: "Proficient in building modern, responsive UIs quickly with Tailwind CSS utility classes and custom styling.",
+        icon: SiPandas,
+        title: "Pandas",
+        comment: "Data cleaning, manipulation, and exploratory data analysis (EDA).",
     },
     {
         id: "04",
-        icon: SiCss3,
-        title: "CSS",
-        comment: "Solid grip on CSS3, animations, media queries, and layout techniques like Flexbox and Grid for responsive design.",
+        icon: TbMathFunction,
+        title: "Visualization (Matplotlib, Seaborn, Plotly)",
+        comment: "Creating interactive and static charts to extract meaningful insights from data.",
     },
     {
         id: "05",
-        icon: SiHtml5,
-        title: "HTML",
-        comment: "Well-versed in semantic HTML5, forms, accessibility, and structuring content for clean, SEO-friendly pages.",
+        icon: SiPostgresql,
+        title: "PostgreSQL",
+        comment: "Writing SQL queries for data extraction, filtering, and database management.",
+    },
+    {
+        id: "06",
+        icon: FaFileExcel,
+        title: "Excel",
+        comment: "Data cleaning, pivot tables, formulas, and quick analysis for business insights.",
     },
     {
         id: "07",
         icon: SiGithub,
         title: "Git & GitHub",
-        comment: "Comfortable using Git for version control and GitHub for project collaboration, code hosting, and issue tracking.",
-    },
-    {
-        id: "06",
-        icon: TbBrandFramerMotion,
-        title: "Motion",
-        comment: "Learning animation libraries like Framer Motion to bring life to UIs with smooth transitions and micro-interactions.",
+        comment: "Version control and project collaboration for data projects.",
     },
 ];
 
@@ -105,14 +101,15 @@ export const WORK_EXPERIENCE = [
 ];
 
 export const ABOUT_ME_DATA = {
-    introduction: "Hi, I'm Muhammad, a passionate frontend developer focused on crafting dynamic and responsive web interfaces.",
-    background: "I'm a fresher with a solid foundation in modern frontend development, consistently leveling up through hands-on projects and real-world practice.",
-    skills: "I have expertise in HTML, CSS, JavaScript, React.js, Tailwind CSS, Git, GitHub, and Motion for creating smooth animations and interactive UI experiences.",
-    projects: "Although I haven't worked professionally yet, I've built multiple personal projects that showcase clean design, responsive layouts, and interactive functionality.",
-    interests: "Outside of coding, I enjoy experimenting with UI/UX concepts, diving into creative tech, and staying updated with frontend trends and tools.",
-    careerGoals: "I aim to join a forward-thinking team where I can contribute to real-world projects, sharpen my frontend expertise, and grow as a creative problem-solver in the tech industry.",
+    introduction: "Hi, I'm Muhammad, an aspiring Data Analyst passionate about turning raw data into meaningful insights and visual stories.",
+    background: "I'm currently building my foundation in data analysis through hands-on practice with real datasets, focusing on Python, SQL, and data visualization tools.",
+    skills: "I work with Python, Pandas, NumPy, PostgreSQL, Excel, and data visualization tools like Matplotlib, Seaborn, and Plotly to analyze and present data effectively.",
+    projects: "I have built personal projects focused on data cleaning, exploratory data analysis (EDA), and visualization dashboards to strengthen my practical understanding.",
+    interests: "Outside of data, I enjoy exploring patterns, improving analytical thinking, and learning how data is used in business decision-making.",
+    careerGoals: "My goal is to become a skilled Data Analyst, work on real-world datasets, and grow into a professional who helps businesses make data-driven decisions.",
+
     stats: {
-        yearsOfExperience: "None",
+        yearsOfExperience: "Fresher",
         numberOfProjects: 0,
         certificationsEarned: 0,
     },
