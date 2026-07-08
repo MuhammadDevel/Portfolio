@@ -36,7 +36,7 @@ const Hero = () => {
         viewport={{ once: true }}
         custom={1}
       >
-        <span className="text-sm lg:text-lg text-blue-200 font-thin">A Data Analyst</span>
+        <span className="text-sm lg:text-lg text-blue-200 font-thin">Data Analyst • AI Student</span>
         <motion.h2
           className="text-3xl mt-3 lg:text-5xl lg:mt-5"
           variants={fadeUp}

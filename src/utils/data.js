@@ -4,14 +4,16 @@ import {
     SiNumpy,
     SiPandas,
     SiGithub,
-    SiHtml5
+    SiPowerbi,
+    SiJupyter,
 } from "react-icons/si";
 import { FaFileExcel } from "react-icons/fa";
-import { TbMathFunction } from "react-icons/tb"; // matplotlib, seaborn, plotly
+import { TbMathFunction } from "react-icons/tb";
+import { VscVscode } from "react-icons/vsc";
 
 export const PROFILE_DATA = {
     name: "Muhammad Devel",
-    tagline: "Turning data into insights – a passionate Data Analyst focused on Python, SQL & visualization.",
+    tagline: "Turning data into actionable insights through analytics, visualization, and problem-solving. Passionate about building data-driven solutions with Python, SQL, Excel, and Power BI.",
     jobTitle: "Data Analyst",
     location: "Karachi, Pakistan",
 
@@ -36,43 +38,61 @@ export const SKILLS = [
         id: "01",
         icon: SiPython,
         title: "Python",
-        comment: "Core language for data analysis, automation, and data-driven problem solving.",
+        comment: "Core programming language for data analysis, automation, and problem solving.",
     },
     {
         id: "02",
         icon: SiNumpy,
         title: "NumPy",
-        comment: "Efficient numerical computing and array-based data processing.",
+        comment: "High-performance numerical computing and efficient array operations.",
     },
     {
         id: "03",
         icon: SiPandas,
         title: "Pandas",
-        comment: "Data cleaning, manipulation, and exploratory data analysis (EDA).",
+        comment: "Data cleaning, transformation, manipulation, and exploratory data analysis (EDA).",
     },
     {
         id: "04",
         icon: TbMathFunction,
-        title: "Visualization (Matplotlib, Seaborn, Plotly)",
-        comment: "Creating interactive and static charts to extract meaningful insights from data.",
+        title: "Data Visualization",
+        comment: "Creating meaningful visualizations using Matplotlib, Seaborn, and Plotly.",
     },
     {
         id: "05",
         icon: SiPostgresql,
         title: "PostgreSQL",
-        comment: "Writing SQL queries for data extraction, filtering, and database management.",
+        comment: "Writing SQL queries for data extraction, filtering, joins, and database management.",
     },
     {
         id: "06",
         icon: FaFileExcel,
         title: "Excel",
-        comment: "Data cleaning, pivot tables, formulas, and quick analysis for business insights.",
+        comment: "Data cleaning, pivot tables, formulas, charts, and business reporting.",
     },
     {
         id: "07",
+        icon: SiPowerbi,
+        title: "Power BI",
+        comment: "Building interactive dashboards and reports for data-driven decision making.",
+    },
+    {
+        id: "08",
+        icon: SiJupyter,
+        title: "Jupyter Notebook",
+        comment: "Interactive environment for data exploration, analysis, and experimentation.",
+    },
+    {
+        id: "09",
+        icon: VscVscode,
+        title: "VS Code",
+        comment: "Primary development environment for writing, testing, and managing code.",
+    },
+    {
+        id: "10",
         icon: SiGithub,
         title: "Git & GitHub",
-        comment: "Version control and project collaboration for data projects.",
+        comment: "Version control, collaboration, and project management.",
     },
 ];
 
@@ -101,12 +121,23 @@ export const WORK_EXPERIENCE = [
 ];
 
 export const ABOUT_ME_DATA = {
-    introduction: "Hi, I'm Muhammad, an aspiring Data Analyst passionate about turning raw data into meaningful insights and visual stories.",
-    background: "I'm currently building my foundation in data analysis through hands-on practice with real datasets, focusing on Python, SQL, and data visualization tools.",
-    skills: "I work with Python, Pandas, NumPy, PostgreSQL, Excel, and data visualization tools like Matplotlib, Seaborn, and Plotly to analyze and present data effectively.",
-    projects: "I have built personal projects focused on data cleaning, exploratory data analysis (EDA), and visualization dashboards to strengthen my practical understanding.",
-    interests: "Outside of data, I enjoy exploring patterns, improving analytical thinking, and learning how data is used in business decision-making.",
-    careerGoals: "My goal is to become a skilled Data Analyst, work on real-world datasets, and grow into a professional who helps businesses make data-driven decisions.",
+    introduction:
+        "Hi, I'm Muhammad, an Artificial Intelligence student with a strong passion for Data Analytics, Artificial Intelligence, and Machine Learning. I enjoy transforming raw data into meaningful insights that support smarter decision-making.",
+
+    background:
+        "My journey into technology began with web development, where I built a strong foundation through self-learning. As I explored different fields, I discovered my passion for AI and Data Analytics, which inspired me to pursue a Bachelor's degree in Artificial Intelligence. Since then, I have focused on developing practical analytical and problem-solving skills through university coursework, online learning, and personal projects.",
+
+    skills:
+        "I work with Python, SQL, Excel, Power BI, Pandas, NumPy, Matplotlib, Seaborn, and Plotly to clean, analyze, visualize, and communicate data effectively. I continuously expand my knowledge by building projects and exploring modern analytics techniques.",
+
+    projects:
+        "My projects focus on data cleaning, exploratory data analysis (EDA), interactive dashboards, and data visualization. Each project helps me strengthen my practical understanding of analytics while improving my ability to extract valuable insights from real-world datasets.",
+
+    interests:
+        "I'm passionate about uncovering patterns in data, solving analytical problems, and learning how businesses use data to make strategic decisions. Beyond analytics, I continue exploring Artificial Intelligence and Machine Learning to broaden my technical expertise.",
+
+    careerGoals:
+        "My goal is to build a successful career as a Data Analyst, contribute to data-driven decision-making, and continuously grow my expertise in Artificial Intelligence and Machine Learning by working on impactful real-world projects.",
 
     stats: {
         yearsOfExperience: "Fresher",

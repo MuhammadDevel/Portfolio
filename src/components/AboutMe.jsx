@@ -28,7 +28,7 @@ const AboutMe = () => {
         transition={{ delay: 0.1 }}
       >
         <motion.img
-          className="w-full h-80 object-cover object-top rounded-lg mb-4 md:mb-0"
+          className="w-full h-auto object-cover object-top rounded-lg mb-4 md:mb-0"
           loading="lazy"
           src="/profile-pic-2.png"
           alt="profile pic"
@@ -36,7 +36,7 @@ const AboutMe = () => {
         />
 
         <motion.div
-          className="col-span-2 bg-gradient-to-br from-blue-950 to-slate-900 rounded-lg border border-blue-800/40 p-6"
+          className="col-span-2 bg-gradient-to-br from-blue-950 to-slate-900 rounded-lg border border-blue-800/40 p-6 flex flex-col justify-center items-center text-center"
           variants={fadeInUp}
           transition={{ delay: 0.2 }}
         >
