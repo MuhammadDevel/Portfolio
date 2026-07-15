@@ -12,7 +12,7 @@ import { TbMathFunction } from "react-icons/tb";
 import { VscVscode } from "react-icons/vsc";
 
 export const PROFILE_DATA = {
-    name: "Muhammad Devel",
+    name: "Muhammad Zaidi",
     tagline: "Turning data into actionable insights through analytics, visualization, and problem-solving. Passionate about building data-driven solutions with Python, SQL, Excel, and Power BI.",
     jobTitle: "Data Analyst",
     location: "Karachi, Pakistan",
